@@ -2,9 +2,9 @@
 
 Belt2Watch sends live treadmill pace to a compatible running watch through your Android phone. The phone reads the treadmill’s Bluetooth data and presents itself to the watch as a running sensor. You can also send a simulated pace when a treadmill connection is unavailable.
 
-<img src="milestones/Treadmill%20Bridge.png" alt="Early design mockup with treadmill and watch status, current pace, distance, and incline" width="280">
+## Screenshots
 
-*Early design mockup.*
+<img src="docs/screenshots/treadmill.png" alt="Treadmill screen showing speed, distance, incline, and device selection" width="280"> <img src="docs/screenshots/simulation.png" alt="Simulation screen showing the pace dial and start button" width="280">
 
 ## Getting started
 
