@@ -273,8 +273,8 @@ internal class BridgeService : Service() {
         val stop = PendingIntent.getService(this, 0, Intent(this, BridgeService::class.java).setAction(STOP),
             PendingIntent.FLAG_IMMUTABLE)
         return Notification.Builder(this, CHANNEL)
-            .setSmallIcon(android.R.drawable.stat_notify_sync)
-            .setContentTitle("Treadmill Bridge")
+            .setSmallIcon(R.drawable.ic_bridge_status)
+            .setContentTitle(getString(R.string.app_name))
             .setContentText(status)
             .setContentIntent(open)
             .setOngoing(true)

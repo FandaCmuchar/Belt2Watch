@@ -4,5 +4,5 @@ pluginManagement {
 dependencyResolutionManagement {
     repositories { google(); mavenCentral() }
 }
-rootProject.name = "TreadmillBridge"
+rootProject.name = "Belt2Watch"
 include(":app")
